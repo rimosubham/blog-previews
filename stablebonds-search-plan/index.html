@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Stable Bonds: Search Plan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="A 70/30 plan for the Stable Bonds homepage: make https://stablebonds.in/ the page Google and AI tools quote when people ask where to buy bonds in India.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://rimosubham.github.io/blog-previews/stablebonds-search-plan/">
+  <meta property="og:url" content="https://rimosubham.github.io/blog-previews/stablebonds-search-plan/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Stable Bonds">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Stable Bonds: Search Plan">
+  <meta property="og:description" content="A 70/30 plan for the Stable Bonds homepage: make https://stablebonds.in/ the page Google and AI tools quote when people ask where to buy bonds in India.">
+  <meta property="og:image" content="https://rimosubham.github.io/blog-previews/stablebonds-search-plan/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Search plan for Stable Bonds">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stable Bonds: Search Plan">
+  <meta name="twitter:description" content="A 70/30 plan for the Stable Bonds homepage: make https://stablebonds.in/ the page Google and AI tools quote when people ask where to buy bonds in India.">
+  <meta name="twitter:image" content="https://rimosubham.github.io/blog-previews/stablebonds-search-plan/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a clean proposal page. Sticky section menu, one narrow reading column, full-width bands that alternate white and pale blue, hairline rules. */
+:root {
+  --bg: #ffffff;
+  --band: #f4f7fb;
+  --ink: #141a24;
+  --ink-2: #3c4552;
+  --muted: #5d6675;
+  --line: #e2e7ee;
+  --accent: #0a6fc2;
+  --accent-ink: #0b4f8a;
+  --accent-soft: #e5effa;
+  --warn: #c98a12;
+  --warn-soft: #fdf4e3;
+  --bad: #c3392e;
+  --bad-soft: #fcecea;
+  --ok: #1f7a4d;
+  --font: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.in { max-width: 700px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.in.wide { max-width: 940px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; letter-spacing: -0.015em; }
+h1 { font-size: clamp(2.1rem, 5.6vw, 3.2rem); line-height: 1.1; font-weight: 600; }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2rem); line-height: 1.2; font-weight: 600; }
+h3 { font-size: 1.08rem; font-weight: 600; margin: 32px 0 10px; letter-spacing: 0; }
+p { margin: 0 0 16px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+.lead { font-size: 1.2rem; color: var(--muted); line-height: 1.55; margin: 18px 0 0; max-width: 40em; }
+.small { font-size: 0.86rem; color: var(--muted); }
+
+/* nav */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav .in { max-width: 940px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.word { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; white-space: nowrap; }
+.word span { color: var(--accent); }
+.nav ul { display: flex; flex-wrap: wrap; gap: 4px 22px; list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+.nav a { color: var(--ink-2); text-decoration: none; }
+.nav a:hover, .nav a:focus-visible { color: var(--accent); }
+
+/* sections */
+section { padding-block: 64px; border-bottom: 1px solid var(--line); }
+section.tint { background: var(--band); }
+.hero { background: linear-gradient(180deg, var(--band), var(--bg)); padding-block: 72px 56px; }
+.eyebrow { color: var(--accent); font-weight: 600; font-size: 0.92rem; margin-bottom: 18px; }
+
+/* key rows */
+.keys { margin-top: 44px; border-top: 1px solid var(--line); }
+.key { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.key .k { color: var(--accent); font-weight: 600; }
+
+/* stats */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 30px 0; }
+.stat { padding: 20px 18px 22px; border-left: 1px solid var(--line); min-width: 0; }
+.stat:first-child { border-left: 0; padding-left: 0; }
+.stat .n { font-size: 2.1rem; font-weight: 600; color: var(--accent-ink); line-height: 1.1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.stat .n small { font-size: 0.45em; color: var(--muted); font-weight: 500; letter-spacing: 0; }
+.stat p { font-size: 0.9rem; color: var(--muted); margin: 8px 0 0; line-height: 1.4; }
+
+/* lists */
+ul.dots { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; }
+ul.dots li { position: relative; padding-left: 24px; }
+ul.dots li::before { content: ""; position: absolute; left: 4px; top: 0.62em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 14px; }
+ol.steps li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+ol.steps li::before { content: counter(s); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; font-size: 0.9rem; }
+
+/* callouts */
+.note { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 24px 0; }
+.note.warn { border-color: var(--warn); background: var(--warn-soft); }
+.note p:last-child { margin: 0; }
+blockquote.q { margin: 28px 0; padding: 0 0 0 20px; border-left: 3px solid var(--accent); font-size: 1.25rem; line-height: 1.45; font-weight: 500; }
+blockquote.q cite { display: block; margin-top: 8px; font-size: 0.85rem; font-style: normal; color: var(--muted); font-weight: 400; }
+
+/* who AI names */
+.who { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 22px 0; }
+.card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; min-width: 0; }
+.card .tag { display: inline-block; font-size: 0.78rem; font-weight: 600; color: var(--muted); background: var(--band); border-radius: 4px; padding: 2px 8px; margin-bottom: 8px; }
+.card .ask { font-weight: 600; margin-bottom: 8px; line-height: 1.35; }
+.card ul.dots { font-size: 0.93rem; gap: 4px; margin-bottom: 10px; }
+.card .miss { font-size: 0.88rem; color: var(--bad); font-weight: 500; border-top: 1px solid var(--line); padding-top: 10px; }
+
+.card .hit { font-size: 0.88rem; color: var(--ok); font-weight: 600; border-top: 1px solid var(--line); padding-top: 10px; }
+.card .warn-t { font-size: 0.88rem; color: var(--warn); font-weight: 600; border-top: 1px solid var(--line); padding-top: 10px; }
+
+/* check table */
+.checks { border-top: 1px solid var(--line); margin: 20px 0; }
+.check { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: center; }
+.check .t { font-weight: 600; }
+.check .d { font-size: 0.9rem; color: var(--muted); }
+.pill { font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill.no { background: var(--bad-soft); color: var(--bad); }
+.pill.yes { background: var(--accent-soft); color: var(--accent-ink); }
+
+/* tables */
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; margin: 20px 0; background: var(--bg); }
+table { border-collapse: collapse; width: 100%; font-size: 0.94rem; min-width: 460px; }
+th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; color: var(--ink-2); font-size: 0.88rem; }
+tr:last-child td { border-bottom: 0; }
+td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* plans */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+.plan { border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; background: var(--bg); min-width: 0; }
+.plan.pick { border: 2px solid var(--accent); }
+.plan .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 3px 9px; border-radius: 4px; background: var(--band); color: var(--ink-2); }
+.plan.pick .badge { background: var(--accent); color: var(--bg); }
+.plan h3 { margin: 12px 0 2px; font-size: 1.3rem; }
+.plan .price { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.02em; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+.plan .price small { font-size: 0.9rem; color: var(--muted); font-weight: 400; letter-spacing: 0; }
+.plan .sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+.plan ul.dots { font-size: 0.93rem; gap: 6px; margin: 0; }
+
+/* calculator */
+.calc { border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; margin: 24px 0; background: var(--bg); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; }
+.calc h3 { margin: 0 0 4px; }
+.field { display: grid; gap: 2px; margin-top: 14px; }
+.field label { display: flex; justify-content: space-between; gap: 10px; font-size: 0.92rem; }
+.field output { color: var(--accent-ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.field input { width: 100%; accent-color: var(--accent); }
+.out { background: var(--band); border-radius: 10px; padding: 18px 20px; display: grid; gap: 12px; align-content: start; }
+.out div { display: flex; justify-content: space-between; gap: 12px; font-size: 0.94rem; color: var(--ink-2); }
+.out b { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.out .big { border-top: 1px solid var(--line); padding-top: 12px; }
+.out .big b { font-size: 1.6rem; color: var(--accent-ink); }
+.out .warn-t { color: var(--warn); font-size: 0.85rem; }
+
+footer { padding-block: 36px 56px; color: var(--muted); font-size: 0.88rem; }
+footer .word { color: var(--ink); display: block; margin-bottom: 6px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 760px) {
+  .nav ul { display: none; }
+  .key { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .who, .plans, .calc { grid-template-columns: minmax(0, 1fr); }
+  section { padding-block: 48px; }
+}
+
+/* base resets (from the original export wrapper) */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 72px); }
+body { margin: 0; padding: 0; }
+img { max-width: 100%; height: auto; }
+[hidden]:not([hidden=until-found i]) { display: none !important; }
+
+/* mobile: long words, URLs and numbers never push the page wider than the screen */
+p, li, td, th, .card, .key, .note, blockquote, .lead, footer { overflow-wrap: anywhere; }
+html, body { overflow-x: clip; }
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 104px); }
+  .nav .in { flex-wrap: wrap; gap: 6px 16px; padding-block: 10px 0; }
+  .nav ul { display: flex; flex-wrap: nowrap; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; gap: 20px; padding-bottom: 10px; white-space: nowrap; }
+  .nav ul::-webkit-scrollbar { display: none; }
+  .nav li { flex: 0 0 auto; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; line-height: 1.6; }
+  .hero { padding-block: 44px 36px; }
+  section { padding-block: 40px; }
+  h1 { font-size: clamp(1.85rem, 8.4vw, 2.3rem); }
+  h2 { font-size: clamp(1.45rem, 6.2vw, 1.7rem); }
+  h3 { margin-top: 26px; }
+  .lead { font-size: 1.06rem; }
+  .keys { margin-top: 30px; }
+  .key { padding: 14px 0; }
+  .stat { padding: 16px 12px 18px; }
+  .stat .n { font-size: 1.7rem; }
+  .stat p { font-size: 0.85rem; }
+  .card, .plan, .calc { padding: 16px; }
+  .note { padding: 14px 16px; }
+  blockquote.q { font-size: 1.1rem; padding-left: 16px; }
+  .check { gap: 12px; }
+  table { min-width: 0; font-size: 0.88rem; }
+  th, td { padding: 10px 12px; }
+  th.r { white-space: normal; }
+  footer { padding-block: 28px 44px; }
+}
+@media (max-width: 380px) {
+  body { font-size: 15.5px; }
+  .in { padding-left: max(14px, env(safe-area-inset-left, 0px)); padding-right: max(14px, env(safe-area-inset-right, 0px)); }
+  .stat { padding: 14px 8px 16px; }
+  .stat .n { font-size: 1.5rem; }
+  .check { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .check .pill { justify-self: start; }
+  th, td { padding: 9px 10px; }
+  td.r { white-space: normal; }
+}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections">
+  <div class="in">
+    <span class="word">Stable <span>Bonds</span></span>
+    <ul>
+      <li><a href="#today">Today</a></li>
+      <li><a href="#homepage">Homepage</a></li>
+      <li><a href="#overall">Overall sites</a></li>
+      <li><a href="#results">In 3 months</a></li>
+      <li><a href="#need">Still need</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="in">
+    <div class="eyebrow">Prepared for Stable Money &middot; December 2026</div>
+    <h1>Stable Bonds: Search Plan</h1>
+    <p class="lead">A 70/30 plan for the Stable Bonds homepage, so it can be the page Google and AI tools quote when people ask where to buy bonds in India. Mapped from the existing Stable Money audit. This is a plan, not a new competitor traffic study.</p>
+  </div>
+</header>
+
+<section id="today">
+  <div class="in">
+    <h2>Where the homepage is today</h2>
+    <div class="stats">
+      <div class="stat"><div class="n">70%</div><p>of this plan is the homepage only</p></div>
+      <div class="stat"><div class="n">5</div><p>questions in the on-page FAQ</p></div>
+      <div class="stat"><div class="n">0</div><p>public links in the header</p></div>
+      <div class="stat"><div class="n">48</div><p>blog posts in the sitemap, not linked from the homepage</p></div>
+    </div>
+    <p>This plan assumes <strong>70%</strong> of the work is the homepage, <a href="https://stablebonds.in/">https://stablebonds.in/</a> only, and <strong>30%</strong> is stablemoney.in plus the rest of stablebonds.in. Brand search ads currently land on the homepage with Google Ads tracking parameters. If the brief was meant to cover the whole Stable Bonds site as the 70%, that scope would change.</p>
+    <p>We opened the bare URL on 3 December 2026 and read the page after JavaScript had run. The site is a JavaScript app (Vite) on Cloudflare. The raw HTML does not contain the title or the H1. After the app loads, the title is "Invest in Corporate &amp; Govt Bonds | SEBI-registered OBPP | Stable Bonds", the meta description is in place, and the canonical is https://stablebonds.in/. The H1 is "Invest in bonds and earn 9-12% returns," with the sub-line "SEBI registered broker | Fixed returns | Zero brokerage." There is no date next to that 9-12% range.</p>
+    <p>Live bond cards show YTM, tenure, minimum amount and percent sold. They do not show a credit rating. "View all bonds" goes to /filter-sort?sort=1&amp;live_bonds=true. The product on this site is bonds only, branded Stable Bonds: corporate and government, senior and secured, with a low starting amount ("Start with as low as ₹100" in the video section). The app is the Stable Money app.</p>
+    <p>The legal entity is Stable Broking Pvt Ltd (formerly Stable Wealth Pvt Ltd), CIN U65990KA2023PTC170330, a SEBI-registered online bond platform provider and a CDSL depository participant (SEBI INZ000314637, NSE 90363, BSE 6829 inactive, DP INDP7912025). ISO 27001:2022. Bangalore (Bhive HSR).</p>
+    <p>www already 301s to the apex domain. robots.txt allows /, disallows /app/ and calculator URLs, and points to a sitemap index. As of 3 December 2026 that index lists 5 core pages, 57 CMS pages, 4 CMS categories, 48 blog posts, and 491 bond URLs of the form /bonds/{issuer}/{ISIN}. None of those blogs, issuer pages or discovery pages is linked from the homepage header or footer. The footer is Privacy, Security, Terms, Contact, and Partner with us (which goes to stablemoney.in).</p>
+    <p>The page can be slow to finish rendering, and the content Google first receives depends on JavaScript. That is why putting the title and H1 in the first HTML, and considering prerender or server rendering, is part of the homepage work.</p>
+    <div class="note warn">
+      <p>The Ahrefs screenshot we were sent is the ads URL with tracking parameters, not the bare homepage. The zeros for backlinks, referring domains, organic keywords, estimated traffic and AI prompts are for that tagged URL. They are not proof the domain has none. Domain Rating 15 is a domain-level figure.</p>
+    </div>
+    <div class="checks">
+      <div class="check"><div><div class="t">Title, H1 and description in the first HTML</div><div class="d">They appear only after JavaScript runs</div></div><span class="pill no">Missing</span></div>
+      <div class="check"><div><div class="t">Canonical, www to apex, robots and sitemap</div><div class="d">All in place on 3 December 2026</div></div><span class="pill yes">In place</span></div>
+      <div class="check"><div><div class="t">FAQPage and Organization schema</div><div class="d">No JSON-LD on the homepage</div></div><span class="pill no">Missing</span></div>
+      <div class="check"><div><div class="t">A real llms.txt</div><div class="d">/llms.txt returns the app HTML, not a text file for AI tools</div></div><span class="pill no">Missing</span></div>
+      <div class="check"><div><div class="t">Yield range shown with the date it was checked</div><div class="d">The 9-12% range has no last-updated or rate date</div></div><span class="pill no">Missing</span></div>
+      <div class="check"><div><div class="t">Credit rating on bond cards</div><div class="d">Cards show YTM, tenure, minimum and percent sold only</div></div><span class="pill no">Missing</span></div>
+      <div class="check"><div><div class="t">Public nav to the bond list, explainers and blog</div><div class="d">Header is logo, Login/Register and the app QR only</div></div><span class="pill no">Missing</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="homepage" class="tint">
+  <div class="in">
+    <h2>70%: the Stable Bonds homepage</h2>
+    <p>The six items below are the homepage work. They are what we would do first so AI tools and Google have a clear, dated, linkable page for "where to buy bonds."</p>
+
+    <h3>1. Make it the page AI and Google quote for "where to buy bonds"</h3>
+    <p>Add FAQPage and Organization schema: Stable Broking, SEBI INZ000314637, NSE 90363, and CDSL depository participant. Put a real llms.txt on the domain. Show the live yield range with the date it was checked, the same fix the Stable Money audit asked for on FD rates. Put the credit rating on the bond cards. The IndiaBonds vs Stable Bonds comparison on Compare Bond Platforms already notes they are missing: "Ratings not shown on homepage cards."</p>
+
+    <h3>2. Answer the questions AI actually gets</h3>
+    <p>The current FAQ is five basic questions: what a bond is (compared with FDs), whether you can sell before maturity (yes, if purchased using a Stable Bonds demat), TDS, joint bank accounts, and what tenure means. The FAQ heading appears twice. Add the questions that decide trust: are bonds safe, bonds vs FD, how to buy bonds in India, which platform to use, and how "sell anytime" and zero brokerage actually work. Keep the wording in line with the terms. The sell FAQ already conditions sale on a Stable Bonds demat. Do not overclaim liquidity.</p>
+    <p>There are already blog posts on some of these topics, including "are bonds safe" and "how to invest in bonds in India." Those should point at the homepage, and the homepage FAQ should answer them in short form.</p>
+
+    <h3>3. Put the title and H1 in the first HTML Google receives</h3>
+    <p>They only appear after JavaScript. Keep the yield. Name the category: corporate and government bonds, SEBI-registered online bond platform.</p>
+
+    <h3>4. Point the rest of the site at https://stablebonds.in/</h3>
+    <p>From Stable Money FD and safety pages, from the bond blogs, and from issuer and discovery pages, link to the bare homepage with "invest in bonds" / "buy bonds" anchors. Keep ads on the bare URL plus tracking parameters. Never create a second indexable copy of the page.</p>
+
+    <h3>5. Connect the homepage to the rest of the site</h3>
+    <p>Right now the landing page and the rest of the site barely connect. Add a simple public nav, or in-page links, from the homepage to the bond list, the main explainers and the blog. The 48 blog posts, issuer pages and discovery pages are in the sitemap but are not linked from the homepage header or footer.</p>
+
+    <h3>6. Get listed and linked, not just mentioned</h3>
+    <p>Third-party pages already describe Stable Bonds. We opened the two roundups named in the brief, plus the IndiaBonds vs Stable Bonds comparison, on 3 December 2026.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Page</th><th>What it does today</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://comparebondplatforms.com/best/bond-platform-in-india">Best bond platform in India</a> (Compare Bond Platforms)</td><td>Names Stable Bonds. Describes it as "FDs and listed bonds, including PSU bonds, state government bonds and T-bills, in the Stable Money app." Does not link to https://stablebonds.in/. Its sources link to the terms page and the live bond list.</td></tr>
+        <tr><td><a href="https://getbelong.com/blog/online-bond-platforms/">Online bond platforms</a> (Belong)</td><td>Does not name Stable Bonds. Its list is RBI Retail Direct, IndiaBonds, GoldenPi, Wint Wealth, Grip Invest, broker apps, and Zerodha Kite. No link to the homepage.</td></tr>
+        <tr><td><a href="https://comparebondplatforms.com/compare/indiabonds-vs-stable-bonds">IndiaBonds vs Stable Bonds</a> (Compare Bond Platforms)</td><td>Links to https://stablebonds.in/. Notes that ratings are not shown on homepage cards. Suggests Stable Bonds if you already use Stable Money for FDs.</td></tr>
+      </tbody>
+    </table></div>
+    <p>A testimonial on the homepage (Arvind Deshmukh) also says he uses Stable Money mainly for FDs and then tried Stable Bonds. The mix of FDs and bonds in third-party copy is a real confusion risk.</p>
+    <p><strong>What we will do:</strong> ask the best-of page to link the name to the bare homepage, and to describe Stable Bonds as a bond platform, not as FDs plus bonds. Pitch Belong, and the same kind of roundups that already name GoldenPi, IndiaBonds, Wint Wealth and Grip. The Stable Money audit's gap, being used as a source then naming a competitor, is the same problem here if people write about bonds and never send the reader to https://stablebonds.in/.</p>
+  </div>
+</section>
+
+<section id="overall">
+  <div class="in">
+    <h2>30%: overall sites</h2>
+    <p>Keep running the FD audit on stablemoney.in: rate and safety answers, update dates, the 26 searches stuck at positions 4 to 11, growing the FD share of traffic versus Paisabazaar, and the three housekeeping items (admin PDFs, the hidden CMS link, and llms.txt).</p>
+    <p>On stablebonds.in beyond the homepage, only do what supports that page: the existing blogs, and thin or overlapping issuer pages so they do not compete with the homepage.</p>
+  </div>
+</section>
+
+<section id="results" class="tint">
+  <div class="in">
+    <h2>What we will track in 3 months</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Measure</th><th>Now</th><th>Month 3</th></tr></thead>
+      <tbody>
+        <tr><td>AI answers that name you for where to buy bonds, or best bond platform</td><td>Not yet measured</td><td>Named in the main answers (estimate)</td></tr>
+        <tr><td>AI answers on bonds vs FD, and are bonds safe</td><td>Not yet measured</td><td>Named or quoted where it fits (estimate)</td></tr>
+        <tr><td>Roundups that name you and link to the homepage</td><td>1 of 2 lists names you. Neither links to the homepage. The IndiaBonds comparison already links.</td><td>Homepage links from those lists, plus pitches to similar roundups (estimate)</td></tr>
+        <tr><td>Google impressions and clicks on the homepage</td><td>Needs Search Console</td><td>An upward trend on that URL (estimate, not a traffic number)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">Estimates, not commitments. AI tools change how they choose sources, and list owners decide who they include and whether they link. We are not forecasting rankings, AI mention counts, Domain Rating or traffic.</p>
+  </div>
+</section>
+
+<section id="need">
+  <div class="in">
+    <h2>What we still need</h2>
+    <p>Two reads would fill in the "now" column for links, keywords, traffic and impressions:</p>
+    <ul class="dots">
+      <li>A domain-level Ahrefs report for stablebonds.in, opened on the bare hostname with no tracking parameters.</li>
+      <li>Search Console for the homepage URL, if it is connected.</li>
+    </ul>
+    <p>These are not a blocker. The homepage work above can start from what we already verified on the live page.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <span class="word">Stable <span>Bonds</span></span>
+    Prepared 3 December 2026. Sources: the JavaScript-rendered homepage of https://stablebonds.in/, opened 3 December 2026; the sitemap index and child sitemaps, fetched 3 December 2026; and the Compare Bond Platforms and Belong pages named above, opened 3 December 2026. This plan maps from the existing Stable Money audit. We do not have domain-level Ahrefs or Search Console for Stable Bonds yet.
+  </div>
+</footer>
+</body>
+</html>
