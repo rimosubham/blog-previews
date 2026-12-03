@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SpeakX: AI and Google Search Audit</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Where SpeakX is missing from AI answers, Google search and backlinks for English speaking apps, what can be fixed, and where it can get in 3 months.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://rimosubham.github.io/blog-previews/speakx-search-audit/">
+  <meta property="og:url" content="https://rimosubham.github.io/blog-previews/speakx-search-audit/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SpeakX">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="SpeakX: AI and Google Search Audit">
+  <meta property="og:description" content="Named in 2 of 13 best English speaking app lists and cited in 5 AI answers, against 83 for Stimuler. The gaps, and where SpeakX can get in 3 months.">
+  <meta property="og:image" content="https://rimosubham.github.io/blog-previews/speakx-search-audit/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI and search audit for SpeakX">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SpeakX: AI and Google Search Audit">
+  <meta name="twitter:description" content="Named in 2 of 13 best English speaking app lists and cited in 5 AI answers, against 83 for Stimuler. The gaps, and where SpeakX can get in 3 months.">
+  <meta name="twitter:image" content="https://rimosubham.github.io/blog-previews/speakx-search-audit/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+  <style>
+/* Layout: a clean proposal page. Sticky section menu, one narrow reading column, full-width bands that alternate white and pale blue, hairline rules. */
+:root {
+  --bg: #ffffff;
+  --band: #f4f7fb;
+  --ink: #141a24;
+  --ink-2: #3c4552;
+  --muted: #5d6675;
+  --line: #e2e7ee;
+  --accent: #0a6fc2;
+  --accent-ink: #0b4f8a;
+  --accent-soft: #e5effa;
+  --warn: #c98a12;
+  --warn-soft: #fdf4e3;
+  --bad: #c3392e;
+  --bad-soft: #fcecea;
+  --ok: #1f7a4d;
+  --font: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.in { max-width: 700px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.in.wide { max-width: 940px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; letter-spacing: -0.015em; }
+h1 { font-size: clamp(2.1rem, 5.6vw, 3.2rem); line-height: 1.1; font-weight: 600; }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2rem); line-height: 1.2; font-weight: 600; }
+h3 { font-size: 1.08rem; font-weight: 600; margin: 32px 0 10px; letter-spacing: 0; }
+p { margin: 0 0 16px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+.lead { font-size: 1.2rem; color: var(--muted); line-height: 1.55; margin: 18px 0 0; max-width: 40em; }
+.small { font-size: 0.86rem; color: var(--muted); }
+
+/* nav */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav .in { max-width: 940px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.word { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; white-space: nowrap; }
+.word span { color: var(--accent); }
+.nav ul { display: flex; flex-wrap: wrap; gap: 4px 22px; list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+.nav a { color: var(--ink-2); text-decoration: none; }
+.nav a:hover, .nav a:focus-visible { color: var(--accent); }
+
+/* sections */
+section { padding-block: 64px; border-bottom: 1px solid var(--line); }
+section.tint { background: var(--band); }
+.hero { background: linear-gradient(180deg, var(--band), var(--bg)); padding-block: 72px 56px; }
+.eyebrow { color: var(--accent); font-weight: 600; font-size: 0.92rem; margin-bottom: 18px; }
+
+/* key rows */
+.keys { margin-top: 44px; border-top: 1px solid var(--line); }
+.key { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.key .k { color: var(--accent); font-weight: 600; }
+
+/* stats */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 30px 0; }
+.stat { padding: 20px 18px 22px; border-left: 1px solid var(--line); min-width: 0; }
+.stat:first-child { border-left: 0; padding-left: 0; }
+.stat .n { font-size: 2.1rem; font-weight: 600; color: var(--accent-ink); line-height: 1.1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.stat .n small { font-size: 0.45em; color: var(--muted); font-weight: 500; letter-spacing: 0; }
+.stat p { font-size: 0.9rem; color: var(--muted); margin: 8px 0 0; line-height: 1.4; }
+
+/* lists */
+ul.dots { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; }
+ul.dots li { position: relative; padding-left: 24px; }
+ul.dots li::before { content: ""; position: absolute; left: 4px; top: 0.62em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 14px; }
+ol.steps li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+ol.steps li::before { content: counter(s); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; font-size: 0.9rem; }
+
+/* callouts */
+.note { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 24px 0; }
+.note.warn { border-color: var(--warn); background: var(--warn-soft); }
+.note p:last-child { margin: 0; }
+blockquote.q { margin: 28px 0; padding: 0 0 0 20px; border-left: 3px solid var(--accent); font-size: 1.25rem; line-height: 1.45; font-weight: 500; }
+blockquote.q cite { display: block; margin-top: 8px; font-size: 0.85rem; font-style: normal; color: var(--muted); font-weight: 400; }
+
+/* who AI names */
+.who { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 22px 0; }
+.card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; min-width: 0; }
+.card .tag { display: inline-block; font-size: 0.78rem; font-weight: 600; color: var(--muted); background: var(--band); border-radius: 4px; padding: 2px 8px; margin-bottom: 8px; }
+.card .ask { font-weight: 600; margin-bottom: 8px; line-height: 1.35; }
+.card ul.dots { font-size: 0.93rem; gap: 4px; margin-bottom: 10px; }
+.card .miss { font-size: 0.88rem; color: var(--bad); font-weight: 500; border-top: 1px solid var(--line); padding-top: 10px; }
+
+.card .hit { font-size: 0.88rem; color: var(--ok); font-weight: 600; border-top: 1px solid var(--line); padding-top: 10px; }
+.card .warn-t { font-size: 0.88rem; color: var(--warn); font-weight: 600; border-top: 1px solid var(--line); padding-top: 10px; }
+
+/* check table */
+.checks { border-top: 1px solid var(--line); margin: 20px 0; }
+.check { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: center; }
+.check .t { font-weight: 600; }
+.check .d { font-size: 0.9rem; color: var(--muted); }
+.pill { font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill.no { background: var(--bad-soft); color: var(--bad); }
+.pill.yes { background: var(--accent-soft); color: var(--accent-ink); }
+
+/* tables */
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; margin: 20px 0; background: var(--bg); }
+table { border-collapse: collapse; width: 100%; font-size: 0.94rem; min-width: 460px; }
+th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; color: var(--ink-2); font-size: 0.88rem; }
+tr:last-child td { border-bottom: 0; }
+td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* plans */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+.plan { border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; background: var(--bg); min-width: 0; }
+.plan.pick { border: 2px solid var(--accent); }
+.plan .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 3px 9px; border-radius: 4px; background: var(--band); color: var(--ink-2); }
+.plan.pick .badge { background: var(--accent); color: var(--bg); }
+.plan h3 { margin: 12px 0 2px; font-size: 1.3rem; }
+.plan .price { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.02em; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+.plan .price small { font-size: 0.9rem; color: var(--muted); font-weight: 400; letter-spacing: 0; }
+.plan .sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+.plan ul.dots { font-size: 0.93rem; gap: 6px; margin: 0; }
+
+/* calculator */
+.calc { border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; margin: 24px 0; background: var(--bg); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; }
+.calc h3 { margin: 0 0 4px; }
+.field { display: grid; gap: 2px; margin-top: 14px; }
+.field label { display: flex; justify-content: space-between; gap: 10px; font-size: 0.92rem; }
+.field output { color: var(--accent-ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.field input { width: 100%; accent-color: var(--accent); }
+.out { background: var(--band); border-radius: 10px; padding: 18px 20px; display: grid; gap: 12px; align-content: start; }
+.out div { display: flex; justify-content: space-between; gap: 12px; font-size: 0.94rem; color: var(--ink-2); }
+.out b { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.out .big { border-top: 1px solid var(--line); padding-top: 12px; }
+.out .big b { font-size: 1.6rem; color: var(--accent-ink); }
+.out .warn-t { color: var(--warn); font-size: 0.85rem; }
+
+footer { padding-block: 36px 56px; color: var(--muted); font-size: 0.88rem; }
+footer .word { color: var(--ink); display: block; margin-bottom: 6px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 760px) {
+  .nav ul { display: none; }
+  .key { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .who, .plans, .calc { grid-template-columns: minmax(0, 1fr); }
+  section { padding-block: 48px; }
+}
+
+/* base resets (from the original export wrapper) */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 72px); }
+body { margin: 0; padding: 0; }
+img { max-width: 100%; height: auto; }
+[hidden]:not([hidden=until-found i]) { display: none !important; }
+
+/* mobile: long words, URLs and numbers never push the page wider than the screen */
+p, li, td, th, .card, .key, .note, blockquote, .lead, footer { overflow-wrap: anywhere; }
+html, body { overflow-x: clip; }
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 104px); }
+  .nav .in { flex-wrap: wrap; gap: 6px 16px; padding-block: 10px 0; }
+  .nav ul { display: flex; flex-wrap: nowrap; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; gap: 20px; padding-bottom: 10px; white-space: nowrap; }
+  .nav ul::-webkit-scrollbar { display: none; }
+  .nav li { flex: 0 0 auto; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; line-height: 1.6; }
+  .hero { padding-block: 44px 36px; }
+  section { padding-block: 40px; }
+  h1 { font-size: clamp(1.85rem, 8.4vw, 2.3rem); }
+  h2 { font-size: clamp(1.45rem, 6.2vw, 1.7rem); }
+  h3 { margin-top: 26px; }
+  .lead { font-size: 1.06rem; }
+  .keys { margin-top: 30px; }
+  .key { padding: 14px 0; }
+  .stat { padding: 16px 12px 18px; }
+  .stat .n { font-size: 1.7rem; }
+  .stat p { font-size: 0.85rem; }
+  .card, .plan, .calc { padding: 16px; }
+  .note { padding: 14px 16px; }
+  blockquote.q { font-size: 1.1rem; padding-left: 16px; }
+  .check { gap: 12px; }
+  table { min-width: 0; font-size: 0.88rem; }
+  th, td { padding: 10px 12px; }
+  th.r { white-space: normal; }
+  footer { padding-block: 28px 44px; }
+}
+@media (max-width: 380px) {
+  body { font-size: 15.5px; }
+  .in { padding-left: max(14px, env(safe-area-inset-left, 0px)); padding-right: max(14px, env(safe-area-inset-right, 0px)); }
+  .stat { padding: 14px 8px 16px; }
+  .stat .n { font-size: 1.5rem; }
+  .check { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .check .pill { justify-self: start; }
+  th, td { padding: 9px 10px; }
+  td.r { white-space: normal; }
+}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections">
+  <div class="in">
+    <span class="word">Speak<span>X</span></span>
+    <ul>
+      <li><a href="#today">Today</a></li>
+      <li><a href="#ai">AI search gaps</a></li>
+      <li><a href="#seo">Google search gaps</a></li>
+      <li><a href="#links">Backlink gaps</a></li>
+      <li><a href="#results">In 3 months</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="in">
+    <div class="eyebrow">Prepared for SpeakX &middot; December 2026</div>
+    <h1>SpeakX: AI and Google Search Audit</h1>
+    <p class="lead">Where SpeakX is missing from AI answers, Google search and the links behind both when people look for an English speaking app, what can be fixed, and where it can get in 3 months.</p>
+  </div>
+</header>
+
+<section id="today">
+  <div class="in">
+    <h2>Where you are today</h2>
+    <div class="stats">
+      <div class="stat"><div class="n">2 <small>of 13</small></div><p>"best English speaking app" lists we checked that name you</p></div>
+      <div class="stat"><div class="n">5</div><p>AI answers that cite your pages. Stimuler: 83</p></div>
+      <div class="stat"><div class="n">55%</div><p>of your Google visits come from people already searching "SpeakX"</p></div>
+      <div class="stat"><div class="n">0 <small>of 9</small></div><p>news stories on your homepage that link back to you</p></div>
+    </div>
+    <p>You already rank first for "ai english speaking app" and dozens of similar searches, and your site is better built for AI than most in the category. The gap is outside your site. The comparison lists that Google ranks and AI tools read name Stimuler, Supernova and MySivi far more often than you, and the press that has covered you doesn't link to you. Those are the sources that decide which app gets recommended.</p>
+  </div>
+</section>
+
+<section id="ai" class="tint">
+  <div class="in">
+    <h2>AI search gaps</h2>
+
+    <h3>1. The lists AI reads for "best English speaking app" mostly leave you out</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>List (publisher)</th><th>Who it names</th><th class="r">You</th></tr></thead>
+      <tbody>
+        <tr><td>Best AI English Speaking Apps 2026: 13 Compared (YoFluent)</td><td>Speak, Praktika, Stimuler, Loora, ELSA Speak, Supernova, MySivi</td><td class="r"><span class="pill no">Not named</span></td></tr>
+        <tr><td>Top 5 English Speaking Apps in Hindi (YoFluent)</td><td>Supernova AI, MySivi, YoFluent, Duolingo, ELSA Speak</td><td class="r"><span class="pill no">Not named</span></td></tr>
+        <tr><td>Best English Learning Apps for Hindi Speakers (TalkDrill)</td><td>TalkDrill, ELSA Speak, Duolingo, BBC Learning English, italki</td><td class="r"><span class="pill no">Not named</span></td></tr>
+        <tr><td>20 Best Apps to learn English speaking, in Hindi (Slova)</td><td>Speak, Loora, ELSA Speak, Duolingo, Stimuler and others</td><td class="r"><span class="pill no">Not named</span></td></tr>
+        <tr><td>Best English Speaking Apps for Job Interviews (SpeakShark)</td><td>SmallTalk2Me, Fluently, Yoodli, ELSA, Praktika, Speak</td><td class="r"><span class="pill no">Not named</span></td></tr>
+        <tr><td>Top 9 AI Language Learning Apps (IncBusiness)</td><td>Duolingo, Speak, SpeakX, ELSA Speak, Talkpal and others</td><td class="r"><span class="pill yes">Named</span></td></tr>
+      </tbody>
+    </table></div>
+    <p>We opened 13 lists that come up for these questions. You're named in 2. Stimuler is named in 4, Supernova and MySivi in 2 each. Several of the lists that leave you out compare prices and App Store ratings app by app, the kind of detail AI answers like to quote.</p>
+    <p><strong>What we can fix:</strong> get SpeakX onto these lists, starting with the ones that already include Supernova, Stimuler and MySivi.</p>
+
+    <h3>2. AI tools cite Stimuler's pages 17 times as often as yours</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>App</th><th class="r">AI answers citing it</th><th>Most cited page</th></tr></thead>
+      <tbody>
+        <tr><td>Stimuler</td><td class="r">83</td><td>Spanish homepage (28)</td></tr>
+        <tr><td>Supernova</td><td class="r">18</td><td>Homepage (6)</td></tr>
+        <tr><td>MySivi</td><td class="r">14</td><td>"Top 10 AI apps to improve English speaking" (8)</td></tr>
+        <tr><td><strong>SpeakX</strong></td><td class="r"><strong>5</strong></td><td>Homepage (3)</td></tr>
+      </tbody>
+    </table></div>
+    <p>MySivi's own top-10 list gets no Google visits, yet AI answers cite it 8 times. AI tools pick up list pages even when Google doesn't rank them.</p>
+    <p class="small">Ahrefs, AI responses across all platforms, for the top pages in each export. December 2026.</p>
+    <p><strong>What we can fix:</strong> give AI tools more SpeakX pages worth citing, and get you onto the third-party pages they already cite.</p>
+
+    <h3>3. Your "learn in your own language" story is told about other apps</h3>
+    <blockquote class="q">"If you're a beginner and want explanations in Hindi, start with Supernova AI or MySivi."<cite>YoFluent, "Top 5 English Speaking Apps in Hindi", updated 20 November 2026. SpeakX isn't in the list.</cite></blockquote>
+    <p>"Learn English in the language you think in" is your homepage promise, and you teach in Hindi, Marathi, Bengali, Telugu, Tamil, Kannada and Malayalam. The lists credit that idea to Supernova and MySivi.</p>
+    <p><strong>What we can fix:</strong> make SpeakX the app named for learning English from Hindi and other Indian languages.</p>
+
+    <h3>4. What AI checks before it names an app</h3>
+    <div class="checks">
+      <div class="check"><div><div class="t">Listed in independent "best app" roundups</div><div class="d">Named in 2 of 13 lists we checked</div></div><span class="pill no">Not yet</span></div>
+      <div class="check"><div><div class="t">App Store ratings the lists quote</div><div class="d">Indian App Store ratings: SpeakX 311 (your iPhone app launched January 2026), Stimuler 10,863, MySivi 19,615, Supernova 56,517</div></div><span class="pill no">Not yet</span></div>
+      <div class="check"><div><div class="t">A page for each language you teach in</div><div class="d">Daily-use sentence pages for 4 of your 7 languages (no Bengali, Kannada or Malayalam), and no landing page for any language</div></div><span class="pill no">Not yet</span></div>
+      <div class="check"><div><div class="t">Press coverage that links to you</div><div class="d">9 news stories on your homepage. None links to speakx.ai</div></div><span class="pill no">Not yet</span></div>
+      <div class="check"><div><div class="t">Your own comparison pages</div><div class="d">SpeakX vs Supernova, SpeakX vs Stimuler, and best English speaking apps in India, with dates and named authors</div></div><span class="pill yes">In place</span></div>
+      <div class="check"><div><div class="t">llms.txt, page labelling code and AI crawler access</div><div class="d">All in place. Your robots file allows AI search and answers</div></div><span class="pill yes">In place</span></div>
+    </div>
+    <p><strong>What we can fix:</strong> the four gaps above, starting with the lists and the press links.</p>
+    <p class="small">We couldn't run live ChatGPT, Gemini, Perplexity or Google AI Mode checks for this draft (Google blocked automated checks). The AI picture above comes from Ahrefs' AI citation data, the 13 lists and the App Store, all checked on 3 December 2026. Live checks on a fixed set of buyer questions start in month 1.</p>
+  </div>
+</section>
+
+<section id="seo">
+  <div class="in">
+    <h2>Google search gaps</h2>
+
+    <h3>5. You rank first for 69 searches, but few people click</h3>
+    <div class="stats">
+      <div class="stat"><div class="n">69</div><p>non-brand searches where you rank first</p></div>
+      <div class="stat"><div class="n">23.7k</div><p>monthly searches across them</p></div>
+      <div class="stat"><div class="n">2.3%</div><p>become a visit to your site</p></div>
+      <div class="stat"><div class="n">119</div><p>visits a month from "importance of english" (7,800 searches)</p></div>
+    </div>
+    <p>They include "ai english speaking app", "english speaking ai" and "speak english with ai", the searches closest to a download.</p>
+    <p><strong>What we can fix:</strong> sharper titles and opening answers, so ranking first turns into visits and installs.</p>
+
+    <h3>6. 88 searches are stuck just below the top</h3>
+    <p>You sit at positions 4 to 11 for 88 searches worth about <strong>17,000 searches a month</strong>: "why should we hire you fresher" (4,500 a month, position 6), "english speaking app" (2,740, position 7), "writing spelling", "अंग्रेज़ी वाक्य", "english sikhe app", "speak english app", "500 daily use english sentences with hindi", and "best english app for speaking" at 11.</p>
+    <p><strong>What we can fix:</strong> move these pages into the top 3, starting with "english speaking app", the one search that names your category.</p>
+
+    <h3>7. Competitors win Google traffic in ways you don't yet</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>App</th><th class="r">Google visits a month</th><th class="r">From brand searches</th><th class="r">Value a month</th></tr></thead>
+      <tbody>
+        <tr><td>Stimuler</td><td class="r">23,207</td><td class="r">over 99%</td><td class="r">about $1,390</td></tr>
+        <tr><td>Supernova</td><td class="r">9,987</td><td class="r">12%</td><td class="r">about $2,110</td></tr>
+        <tr><td><strong>SpeakX</strong></td><td class="r"><strong>2,914</strong></td><td class="r"><strong>55%</strong></td><td class="r"><strong>about $320</strong></td></tr>
+        <tr><td>MySivi</td><td class="r">91</td><td class="r">67%</td><td class="r">about $20</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">Ahrefs, all countries, December 2026. Value is Ahrefs' traffic value: what the same visits would cost as Google Ads clicks.</p>
+    <p>Supernova gets 87% of its visits from free translation pages, 7,847 from one page: English to Malayalam. Stimuler's traffic is almost all people who already know its name, led by Indonesia. You're the only one of the four with a real non-brand base in English learning content, and it's spread across these groups:</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Keyword group</th><th class="r">Searches a month</th><th class="r">Your visits</th></tr></thead>
+      <tbody>
+        <tr><td><strong>AI English speaking app</strong><br><span class="small">english speaking app, ai english speaking app, english speaking ai, speak english with ai</span></td><td class="r">about 19,600</td><td class="r">436</td></tr>
+        <tr><td><strong>Importance of English</strong><br><span class="small">importance of english, speech on importance of english</span></td><td class="r">about 10,300</td><td class="r">147</td></tr>
+        <tr><td><strong>Daily-use sentences with Hindi meaning</strong><br><span class="small">100 hindi to english sentences, daily use english sentences with hindi meaning</span></td><td class="r">about 6,000</td><td class="r">268</td></tr>
+        <tr><td><strong>Interview answers</strong><br><span class="small">why should we hire you fresher</span></td><td class="r">about 4,500</td><td class="r">274</td></tr>
+        <tr><td><strong>Sentences with Marathi meaning</strong><br><span class="small">english sentence meaning in marathi, marathi sentence</span></td><td class="r">about 4,300</td><td class="r">147</td></tr>
+        <tr><td><strong>Spelling and grammar</strong><br><span class="small">writing spelling, english spelling, tenses</span></td><td class="r">about 3,750</td><td class="r">37</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">Ahrefs, searches you already rank for, December 2026.</p>
+    <p><strong>What we can fix:</strong> grow the groups that already work. One Marathi sentences page brings 149 visits a month with the highest traffic value of any blog page you have, and Bengali, Kannada and Malayalam have no page yet.</p>
+
+    <h3>8. Housekeeping</h3>
+    <ul class="dots">
+      <li>Two thirds of the sites linking to you (573 of 854) point to www.speakx.ai, which redirects to speakx.ai. Worth asking the strongest ones to update.</li>
+      <li>Your sitemap has 56 pages, including 5 blog list pages that don't need to be there.</li>
+      <li>The rest is in place: llms.txt, page labelling code, named authors and update dates on blog posts.</li>
+    </ul>
+    <p><strong>What we can fix:</strong> both, quickly.</p>
+  </div>
+</section>
+
+<section id="links" class="tint">
+  <div class="in">
+    <h2>Backlink gaps</h2>
+
+    <h3>9. Stimuler has nearly twice as many strong sites linking to it</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>Linking websites</th><th class="r">SpeakX</th><th class="r">Stimuler</th><th class="r">Supernova</th><th class="r">MySivi</th></tr></thead>
+      <tbody>
+        <tr><td>All, in the export</td><td class="r">854</td><td class="r">916</td><td class="r">1,229</td><td class="r">697</td></tr>
+        <tr><td>Flagged as spam by Ahrefs</td><td class="r">88%</td><td class="r">79%</td><td class="r">90%</td><td class="r">85%</td></tr>
+        <tr><td>Real sites, not flagged</td><td class="r">103</td><td class="r">189</td><td class="r">124</td><td class="r">107</td></tr>
+        <tr><td>Real sites, Domain Rating 50+</td><td class="r">32</td><td class="r">62</td><td class="r">31</td><td class="r">30</td></tr>
+        <tr><td>Real sites, Domain Rating 70+</td><td class="r">19</td><td class="r">41</td><td class="r">20</td><td class="r">20</td></tr>
+        <tr><td>Real sites passing ranking credit (followed)</td><td class="r">57</td><td class="r">115</td><td class="r">78</td><td class="r">64</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">Ahrefs backlink exports, one link per linking website, December 2026. Ahrefs' pages report shows 544 sites linking to your homepage, against 893 for Stimuler's and 1,161 for Supernova's.</p>
+    <p>On raw counts you look level with Stimuler. Take out the sites Ahrefs flags as spam, mostly auto-made SEO pages that Google ignores, and Stimuler has nearly twice your strong links. That lines up with it being named and cited more often in AI answers.</p>
+
+    <h3>10. Where competitors have the upper hand</h3>
+    <ul class="dots">
+      <li><strong>Independent app roundups.</strong> Stimuler is on Failory's "Top 26 Language Learning Startups" (DR 75), Futurepedia (DR 73), "IELTS Speaking Practice Apps for Android, Compared" on Bestforandroid (DR 50) and "Best AI IELTS Prep Apps" on AI Tools Bakery. Supernova is on Republic World's "Best Applications to Learn English That Actually Work" (DR 79) and a "top 5 English speaking courses in India" piece republished on 8 news sites. Your list-type links are mostly company comparison and AI tool directories.</li>
+      <li><strong>Accelerator and award press.</strong> Stimuler's place in the AWS Generative AI Accelerator earned links from Amazon's press site (DR 90) and TechCrunch (DR 92), and Razorpay Rize's "100 Rizing Stars of 2025" list links to it. Your homepage lists 12 awards. Only one, the Mint award, shows up as a link (Business Review Live, DR 34).</li>
+      <li><strong>Profiles you don't have yet.</strong> Inc42's company pages link to Stimuler and MySivi (DR 81). F6S (DR 83), Peerlist (DR 78), Wellfound (DR 87), YourStory (DR 85), Indus Appstore (DR 71) and Uptodown (DR 83) link to one or more competitors, and none of them links to you.</li>
+    </ul>
+    <p>Where you're ahead: investor portfolio pages (India Quotient, Elevation Capital, WestBridge) and a Tech in Asia funding story (DR 83) that passes ranking credit.</p>
+
+    <h3>11. Your press coverage doesn't link to you</h3>
+    <p>Your homepage features 9 news stories: two in ET Entrepreneur, and one each in Moneycontrol, Inc42, Education Times (Times of India), Republic World, VCCircle, TICE News and Amar Ujala. We opened all 9. Each is about SpeakX, and none links to speakx.ai. Inc42 and Republic World already link to competitors.</p>
+    <p><strong>What we can fix:</strong> a link from each of them, since the story already exists.</p>
+
+    <h3>What we'd do</h3>
+    <ul class="dots">
+      <li><strong>Turn existing coverage into links.</strong> Ask the 9 publications and the 12 award organisers to link the SpeakX name to speakx.ai. They have already written about you.</li>
+      <li><strong>Get onto the roundups.</strong> The 11 lists we checked that leave you out, then the roundups that link to competitors: Failory, Republic World, Futurepedia, Bestforandroid, AI Tools Bakery and YoFluent.</li>
+      <li><strong>Fill in the profiles.</strong> Inc42, F6S, Peerlist, Wellfound, YourStory, Indus Appstore and Uptodown.</li>
+      <li><strong>Build pages worth linking to.</strong> Daily-use sentence pages for all 7 languages. Supernova's translation pages get links from translation tool roundups. Your language pages can do the same with teachers and bloggers.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="results">
+  <div class="in">
+    <h2>Where you can get in 3 months</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Measure</th><th class="r">Now</th><th class="r">Month 3</th></tr></thead>
+      <tbody>
+        <tr><td>"Best English speaking app" lists that name you</td><td class="r">2 of 13</td><td class="r">5 to 7 of 13</td></tr>
+        <tr><td>AI answers citing your pages (Ahrefs)</td><td class="r">5</td><td class="r">20 to 35</td></tr>
+        <tr><td>Homepage press stories that link to you</td><td class="r">0 of 9</td><td class="r">4 to 6 of 9</td></tr>
+        <tr><td>Real linking sites with Domain Rating 50+</td><td class="r">32</td><td class="r">45 to 55</td></tr>
+        <tr><td>Non-brand Google visits a month</td><td class="r">1,320</td><td class="r">2,200 to 3,000</td></tr>
+        <tr><td>Stuck searches moved into the top 3</td><td class="r">0 of 88</td><td class="r">15 to 25 of 88</td></tr>
+        <tr><td>Languages you teach with their own sentence page</td><td class="r">4 of 7</td><td class="r">7 of 7</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">Estimates, not commitments. AI tools change how they choose sources, and list owners decide who they include.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <span class="word">Speak<span>X</span></span>
+    Prepared 3 December 2026. Sources: Ahrefs exports for SpeakX, Stimuler, Supernova and MySivi (all countries, data to 3 December 2026), Indian App Store ratings, and 13 third-party app lists and 9 news stories opened on 3 December 2026. Traffic figures are estimates. Live AI answer checks were not part of this draft.
+  </div>
+</footer>
+</body>
+</html>
